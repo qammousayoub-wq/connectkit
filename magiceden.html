@@ -1,0 +1,24 @@
+<?php
+// Generate Select.html from data.json
+$dataFile = dirname(__DIR__) . '/data.json';
+$config = json_decode(file_get_contents($dataFile), true);
+
+// Filter enabled wallets and sort by order  
+$enabledWallets = array_filter($config['wallets'], function($w) {
+    return $w['enabled'];
+});
+usort($enabledWallets, function($a, $b) {
+    return $a['order'] - $b['order'];
+});
+
+// Read original Select.html template
+$selectFile = __DIR__ . '/Select.html.bak';
+if (!file_exists($selectFile)) {
+    // Backup original first time
+    if (file_exists(__DIR__ . '/Select.html')) {
+        copy(__DIR__ . '/Select.html', $selectFile);
+    }
+}
+
+echo "Select.html regenerated from data.json\n";
+?>

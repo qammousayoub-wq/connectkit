@@ -1,0 +1,550 @@
+<div class="xverse-modal-overlay scwtw-fixed scwtw-inset-0 scwtw-w-full scwtw-h-full scwtw-bg-[#12121280] scwtw-transition-opacity scwtw-duration-200 scwtw-ease-in-out scwtw-pointer-events-auto scwtw-z-[2147483647] scwtw-opacity-100"></div>
+
+<div class="xverse-modal connect-modal-parent scwtw-fixed scwtw-inset-0 scwtw-transition-all scwtw-duration-200 scwtw-ease-in-out scwtw-pointer-events-none scwtw-z-[2147483648] scwtw-opacity-100"><div class="xverse-modal-content scwtw-pointer-events-auto scwtw-flex scwtw-transition-transform scwtw-duration-200 scwtw-ease-in-out scwtw-fixed scwtw-top-1/2 scwtw-left-1/2 -scwtw-translate-x-1/2 scwtw-w-full scwtw-h-full scwtw-max-full md:scwtw-top-0 md:scwtw-right-8 md:scwtw-left-auto md:scwtw-translate-x-0 md:scwtw-w-[360px] md:scwtw-h-[680px] md:scwtw-border md:scwtw-border-[#eaecef] dark:md:scwtw-border-[#ffffff1f] md:scwtw-overflow-y-hidden scwtw-overflow-y-auto -scwtw-translate-y-1/2 md:scwtw-translate-y-0">
+        <div class="scwtw-h-full scwtw-w-full scwtw-bg-[#ffffff] dark:scwtw-bg-[#181818] scwtw-shadow-xl">
+            <div class="scwtw-relative scwtw-z-[2147483649] scwtw-h-full">
+                <div id="loading-container" class="scwtw-absolute scwtw-inset-0 scwtw-z-[2147483648] scwtw-transition-opacity scwtw-duration-500 scwtw-flex scwtw-items-center scwtw-justify-center scwtw-flex-col scwtw-overflow-hidden scwtw-bg-cover scwtw-bg-center scwtw-bg-no-repeat scwtw-bg-left-top xverse-bg-image scwtw-opacity-0 scwtw-hidden">
+                    <div>
+                    <svg width="100%" height="40" viewBox="0 0 80 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <g clip-path="url(#clip0_4818_3050)">
+                        <g class="x-logo">
+                            <path d="M14.0099 14.9768V12.4388C14.0099 12.3373 13.9592 12.2358 13.9084 12.1596L3.07102 1.29683C2.99488 1.22069 2.89336 1.19531 2.79184 1.19531H0.253803C0.126902 1.19531 0.0253804 1.29683 0.0253804 1.42374V3.78411C0.0253804 3.88563 0.0761411 3.98715 0.126902 4.06329L4.01009 7.94648C4.11161 8.048 4.11161 8.1749 4.01009 8.27642L0.076141 12.2104C0.0253803 12.2611 0 12.3119 0 12.3627V14.9515C0 15.0784 0.101521 15.1799 0.228423 15.1799H4.49232C4.61922 15.1799 4.72074 15.0784 4.72074 14.9515V13.4286C4.72074 13.3779 4.74612 13.3017 4.79688 13.2764L6.90345 11.1698C7.00497 11.0683 7.13187 11.0683 7.23339 11.1698L11.142 15.0784C11.2181 15.1545 11.3196 15.1799 11.4211 15.1799H13.7815C13.9084 15.2053 14.0099 15.1037 14.0099 14.9768Z" fill="#ffffff"></path>
+                            <path d="M8.29982 4.54552H10.4318C10.5587 4.54552 10.6602 4.64704 10.6602 4.77394V6.90589C10.6602 7.10893 10.914 7.21045 11.0409 7.05817L13.9596 4.13943C14.0104 4.08867 14.0358 4.03791 14.0358 3.98715V1.42374C14.0358 1.29683 13.9343 1.19531 13.8074 1.19531H11.2186C11.1678 1.19531 11.0917 1.22069 11.0663 1.27145L8.14754 4.16481C7.99526 4.29171 8.09678 4.54552 8.29982 4.54552Z" fill="#EE7A30"></path>
+                        </g>
+                        <path id="v-letter" class="verse-letter" d="M19.6957 15.053L14.9496 1.55066C14.8988 1.39838 15.0004 1.24609 15.178 1.24609H18.4775C18.579 1.24609 18.6551 1.32223 18.7059 1.39838L20.914 8.47949L21.5485 10.6876C21.5485 10.713 21.5739 10.713 21.5739 10.713C21.5992 10.713 21.5992 10.713 21.5992 10.6876C21.7261 10.1038 21.9292 9.3678 22.2084 8.47949L24.4672 1.39838C24.4926 1.29685 24.5941 1.24609 24.6956 1.24609H27.9443C28.0966 1.24609 28.2235 1.39838 28.1727 1.55066L23.3759 15.053C23.3505 15.1545 23.249 15.2053 23.1474 15.2053H19.8988C19.7972 15.2053 19.7211 15.1545 19.6957 15.053Z" fill="#ffffff"></path>
+                        <path id="e-letter" class="verse-letter" d="M35.7104 15.6366C33.4516 15.6366 31.675 14.9513 30.3806 13.5554C29.0862 12.1595 28.4517 10.3828 28.4517 8.20014C28.4517 6.04281 29.0862 4.34233 30.3806 2.94641C31.675 1.52511 33.3247 0.839844 35.3551 0.839844C37.5632 0.839844 39.2637 1.60125 40.4566 3.12407C41.6241 4.62151 42.2332 6.5758 42.2586 9.03769C42.2586 9.16459 42.157 9.26611 42.0301 9.26611H32.3602C32.2079 9.26611 32.1064 9.39302 32.1318 9.5453C32.3095 10.5351 32.6648 11.2965 33.2232 11.8549C33.8323 12.464 34.6445 12.7686 35.6851 12.7686C37.0048 12.7686 37.8678 12.2356 38.3246 11.1696C38.35 11.0935 38.4515 11.0427 38.5277 11.0427H41.751C41.9032 11.0427 42.0048 11.195 41.9794 11.3219C41.6748 12.5148 40.9895 13.5046 39.9743 14.3168C38.8576 15.2051 37.4363 15.6366 35.7104 15.6366ZM35.4312 3.68244C33.7054 3.68244 32.6394 4.59613 32.2333 6.42352C32.2079 6.5758 32.3095 6.7027 32.4618 6.7027H38.1469C38.2738 6.7027 38.4007 6.5758 38.3754 6.4489C38.2738 5.66211 37.9947 5.0276 37.4871 4.51999C36.9541 3.96162 36.2434 3.68244 35.4312 3.68244Z" fill="#ffffff"></path>
+                        <path id="r-letter" class="verse-letter" d="M51.6502 4.21559C51.6502 4.34249 51.5486 4.44402 51.4217 4.44402H47.6654C47.5385 4.44402 47.437 4.54554 47.437 4.67244V15.0022C47.437 15.1291 47.3355 15.2307 47.2086 15.2307H44.0868C43.9599 15.2307 43.8584 15.1291 43.8584 15.0022V5.68765C43.8584 3.22576 45.8634 1.24609 48.3 1.24609H51.3964C51.5233 1.24609 51.6248 1.34762 51.6248 1.47452L51.6502 4.21559Z" fill="#ffffff"></path>
+                        <path id="s-letter" class="verse-letter" d="M59.0853 15.6366C57.0549 15.6366 55.4813 15.2051 54.3392 14.3168C53.2732 13.4792 52.8163 12.3625 52.6641 10.9412C52.6641 10.8143 52.7656 10.6874 52.8925 10.6874H55.9127C56.0143 10.6874 56.1158 10.7635 56.1412 10.8651C56.4204 12.2864 57.2579 12.997 59.0091 12.997C59.8467 12.997 60.4812 12.8447 60.938 12.5655C61.3949 12.261 61.6233 11.8803 61.6233 11.3981C61.6233 11.2204 61.5979 11.0427 61.5218 10.9158C61.4457 10.7635 61.3441 10.6366 61.1919 10.5097C61.0396 10.3828 60.8873 10.3067 60.7858 10.2306C60.6589 10.1544 60.4558 10.0783 60.1766 10.0021C59.8721 9.92599 59.669 9.87523 59.4914 9.84985C59.3391 9.82447 59.0599 9.77371 58.6792 9.69757C58.2985 9.62143 58.0447 9.59605 57.8924 9.54529C57.131 9.39301 56.4965 9.24072 56.0143 9.08844C55.532 8.93616 55.0244 8.70774 54.4914 8.40317C53.9585 8.09861 53.5524 7.69252 53.2986 7.18492C53.0194 6.67731 52.8925 6.0428 52.8925 5.30677C52.8925 3.86009 53.4255 2.74336 54.5168 1.98195C55.6082 1.22054 56.9533 0.814453 58.6284 0.814453C60.4558 0.814453 61.8771 1.22054 62.9177 2.05809C63.8822 2.84488 64.3136 3.88547 64.4913 5.20525C64.5167 5.33215 64.3898 5.45905 64.2629 5.45905H61.3188C61.2172 5.45905 61.1157 5.38291 61.0903 5.25601C60.8873 4.01237 60.1513 3.40325 58.5777 3.40325C57.8163 3.40325 57.2325 3.53015 56.8011 3.80933C56.3696 4.08852 56.1412 4.46922 56.1412 4.95145C56.1412 5.10373 56.1665 5.25601 56.2427 5.40829C56.3188 5.56058 56.4204 5.6621 56.5726 5.76362C56.7249 5.86514 56.8772 5.94128 57.0295 6.01742C57.1818 6.09356 57.3848 6.14432 57.664 6.22046C57.9432 6.2966 58.1716 6.34737 58.3746 6.37275C58.5777 6.42351 58.8569 6.47427 59.2122 6.52503C59.5675 6.60117 59.8467 6.62655 60.0497 6.67731C60.6335 6.80421 61.1157 6.93111 61.4964 7.00725C61.8771 7.10878 62.3086 7.26106 62.8162 7.48948C63.3238 7.7179 63.7045 7.97171 63.9837 8.25089C64.2629 8.53007 64.5167 8.91078 64.7197 9.39301C64.9228 9.87523 65.0243 10.4336 65.0243 11.0681C65.0243 12.464 64.4659 13.5554 63.3746 14.3676C62.3086 15.2305 60.8619 15.6366 59.0853 15.6366Z" fill="#ffffff"></path>
+                        <path id="e2-letter" class="verse-letter" d="M73.4516 15.6366C71.1928 15.6366 69.4162 14.9513 68.1218 13.5554C66.8274 12.1595 66.1929 10.3828 66.1929 8.20014C66.1929 6.04281 66.8274 4.34233 68.1218 2.94641C69.4162 1.52511 71.0659 0.839844 73.0963 0.839844C75.3044 0.839844 77.0049 1.60125 78.1978 3.12407C79.3653 4.62151 79.9744 6.5758 79.9998 9.03769C79.9998 9.16459 79.8982 9.26611 79.7713 9.26611H70.1014C69.9492 9.26611 69.8476 9.39302 69.873 9.5453C70.0507 10.5351 70.406 11.2965 70.9644 11.8549C71.5735 12.464 72.3857 12.7686 73.4263 12.7686C74.746 12.7686 75.609 12.2356 76.0658 11.1696C76.0912 11.0935 76.1927 11.0427 76.2689 11.0427H79.4922C79.6444 11.0427 79.746 11.195 79.7206 11.3219C79.416 12.5148 78.7308 13.5046 77.7155 14.3168C76.5988 15.2051 75.1775 15.6366 73.4516 15.6366ZM73.1471 3.68244C71.4212 3.68244 70.3552 4.59613 69.9492 6.42352C69.9238 6.5758 70.0253 6.7027 70.1776 6.7027H75.8628C75.9897 6.7027 76.1166 6.5758 76.0912 6.4489C75.9897 5.66211 75.7105 5.0276 75.2029 4.51999C74.6953 3.96162 73.9846 3.68244 73.1471 3.68244Z" fill="#ffffff"></path>
+                        </g>
+                        <defs>
+                        <clipPath id="clip0_4818_3050">
+                        <rect width="80" height="14.8221" fill="white" transform="translate(0 0.814453)"></rect>
+                        </clipPath>
+                        </defs>
+                        </svg>
+                    </div>
+                </div>
+                <div id="password-container" class="scwtw-absolute scwtw-inset-0 scwtw-z-[2147483648] scwtw-transition-opacity scwtw-duration-500 scwtw-bg-[#ffffff] dark:scwtw-bg-[#181818] scwtw-opacity-100">
+                    <div class="scwtw-h-full scwtw-flex scwtw-flex-col scwtw-items-center scwtw-justify-center">
+                        <div class="scwtw-flex scwtw-items-center scwtw-justify-center scwtw-mb-3">
+                            <svg class="scwtw-h-[26px] scwtw-w-full" width="80" height="16" viewBox="0 0 80 16" fill="none" xmlns="http://www.w3.org/2000/svg"> <g clip-path="url(#clip0_4818_3050)"> <path d="M19.6957 15.053L14.9496 1.55066C14.8988 1.39838 15.0004 1.24609 15.178 1.24609H18.4775C18.579 1.24609 18.6551 1.32223 18.7059 1.39838L20.914 8.47949L21.5485 10.6876C21.5485 10.713 21.5739 10.713 21.5739 10.713C21.5992 10.713 21.5992 10.713 21.5992 10.6876C21.7261 10.1038 21.9292 9.3678 22.2084 8.47949L24.4672 1.39838C24.4926 1.29685 24.5941 1.24609 24.6956 1.24609H27.9443C28.0966 1.24609 28.2235 1.39838 28.1727 1.55066L23.3759 15.053C23.3505 15.1545 23.249 15.2053 23.1474 15.2053H19.8988C19.7972 15.2053 19.7211 15.1545 19.6957 15.053Z" fill="#ffffff"></path> <path d="M35.7104 15.6366C33.4516 15.6366 31.675 14.9513 30.3806 13.5554C29.0862 12.1595 28.4517 10.3828 28.4517 8.20014C28.4517 6.04281 29.0862 4.34233 30.3806 2.94641C31.675 1.52511 33.3247 0.839844 35.3551 0.839844C37.5632 0.839844 39.2637 1.60125 40.4566 3.12407C41.6241 4.62151 42.2332 6.5758 42.2586 9.03769C42.2586 9.16459 42.157 9.26611 42.0301 9.26611H32.3602C32.2079 9.26611 32.1064 9.39302 32.1318 9.5453C32.3095 10.5351 32.6648 11.2965 33.2232 11.8549C33.8323 12.464 34.6445 12.7686 35.6851 12.7686C37.0048 12.7686 37.8678 12.2356 38.3246 11.1696C38.35 11.0935 38.4515 11.0427 38.5277 11.0427H41.751C41.9032 11.0427 42.0048 11.195 41.9794 11.3219C41.6748 12.5148 40.9895 13.5046 39.9743 14.3168C38.8576 15.2051 37.4363 15.6366 35.7104 15.6366ZM35.4312 3.68244C33.7054 3.68244 32.6394 4.59613 32.2333 6.42352C32.2079 6.5758 32.3095 6.7027 32.4618 6.7027H38.1469C38.2738 6.7027 38.4007 6.5758 38.3754 6.4489C38.2738 5.66211 37.9947 5.0276 37.4871 4.51999C36.9541 3.96162 36.2434 3.68244 35.4312 3.68244Z" fill="#ffffff"></path> <path d="M51.6502 4.21559C51.6502 4.34249 51.5486 4.44402 51.4217 4.44402H47.6654C47.5385 4.44402 47.437 4.54554 47.437 4.67244V15.0022C47.437 15.1291 47.3355 15.2307 47.2086 15.2307H44.0868C43.9599 15.2307 43.8584 15.1291 43.8584 15.0022V5.68765C43.8584 3.22576 45.8634 1.24609 48.3 1.24609H51.3964C51.5233 1.24609 51.6248 1.34762 51.6248 1.47452L51.6502 4.21559Z" fill="#ffffff"></path> <path d="M59.0853 15.6366C57.0549 15.6366 55.4813 15.2051 54.3392 14.3168C53.2732 13.4792 52.8163 12.3625 52.6641 10.9412C52.6641 10.8143 52.7656 10.6874 52.8925 10.6874H55.9127C56.0143 10.6874 56.1158 10.7635 56.1412 10.8651C56.4204 12.2864 57.2579 12.997 59.0091 12.997C59.8467 12.997 60.4812 12.8447 60.938 12.5655C61.3949 12.261 61.6233 11.8803 61.6233 11.3981C61.6233 11.2204 61.5979 11.0427 61.5218 10.9158C61.4457 10.7635 61.3441 10.6366 61.1919 10.5097C61.0396 10.3828 60.8873 10.3067 60.7858 10.2306C60.6589 10.1544 60.4558 10.0783 60.1766 10.0021C59.8721 9.92599 59.669 9.87523 59.4914 9.84985C59.3391 9.82447 59.0599 9.77371 58.6792 9.69757C58.2985 9.62143 58.0447 9.59605 57.8924 9.54529C57.131 9.39301 56.4965 9.24072 56.0143 9.08844C55.532 8.93616 55.0244 8.70774 54.4914 8.40317C53.9585 8.09861 53.5524 7.69252 53.2986 7.18492C53.0194 6.67731 52.8925 6.0428 52.8925 5.30677C52.8925 3.86009 53.4255 2.74336 54.5168 1.98195C55.6082 1.22054 56.9533 0.814453 58.6284 0.814453C60.4558 0.814453 61.8771 1.22054 62.9177 2.05809C63.8822 2.84488 64.3136 3.88547 64.4913 5.20525C64.5167 5.33215 64.3898 5.45905 64.2629 5.45905H61.3188C61.2172 5.45905 61.1157 5.38291 61.0903 5.25601C60.8873 4.01237 60.1513 3.40325 58.5777 3.40325C57.8163 3.40325 57.2325 3.53015 56.8011 3.80933C56.3696 4.08852 56.1412 4.46922 56.1412 4.95145C56.1412 5.10373 56.1665 5.25601 56.2427 5.40829C56.3188 5.56058 56.4204 5.6621 56.5726 5.76362C56.7249 5.86514 56.8772 5.94128 57.0295 6.01742C57.1818 6.09356 57.3848 6.14432 57.664 6.22046C57.9432 6.2966 58.1716 6.34737 58.3746 6.37275C58.5777 6.42351 58.8569 6.47427 59.2122 6.52503C59.5675 6.60117 59.8467 6.62655 60.0497 6.67731C60.6335 6.80421 61.1157 6.93111 61.4964 7.00725C61.8771 7.10878 62.3086 7.26106 62.8162 7.48948C63.3238 7.7179 63.7045 7.97171 63.9837 8.25089C64.2629 8.53007 64.5167 8.91078 64.7197 9.39301C64.9228 9.87523 65.0243 10.4336 65.0243 11.0681C65.0243 12.464 64.4659 13.5554 63.3746 14.3676C62.3086 15.2305 60.8619 15.6366 59.0853 15.6366Z" fill="#ffffff"></path> <path d="M73.4516 15.6366C71.1928 15.6366 69.4162 14.9513 68.1218 13.5554C66.8274 12.1595 66.1929 10.3828 66.1929 8.20014C66.1929 6.04281 66.8274 4.34233 68.1218 2.94641C69.4162 1.52511 71.0659 0.839844 73.0963 0.839844C75.3044 0.839844 77.0049 1.60125 78.1978 3.12407C79.3653 4.62151 79.9744 6.5758 79.9998 9.03769C79.9998 9.16459 79.8982 9.26611 79.7713 9.26611H70.1014C69.9492 9.26611 69.8476 9.39302 69.873 9.5453C70.0507 10.5351 70.406 11.2965 70.9644 11.8549C71.5735 12.464 72.3857 12.7686 73.4263 12.7686C74.746 12.7686 75.609 12.2356 76.0658 11.1696C76.0912 11.0935 76.1927 11.0427 76.2689 11.0427H79.4922C79.6444 11.0427 79.746 11.195 79.7206 11.3219C79.416 12.5148 78.7308 13.5046 77.7155 14.3168C76.5988 15.2051 75.1775 15.6366 73.4516 15.6366ZM73.1471 3.68244C71.4212 3.68244 70.3552 4.59613 69.9492 6.42352C69.9238 6.5758 70.0253 6.7027 70.1776 6.7027H75.8628C75.9897 6.7027 76.1166 6.5758 76.0912 6.4489C75.9897 5.66211 75.7105 5.0276 75.2029 4.51999C74.6953 3.96162 73.9846 3.68244 73.1471 3.68244Z" fill="#ffffff"></path> <path d="M14.0099 14.9768V12.4388C14.0099 12.3373 13.9592 12.2358 13.9084 12.1596L3.07102 1.29683C2.99488 1.22069 2.89336 1.19531 2.79184 1.19531H0.253803C0.126902 1.19531 0.0253804 1.29683 0.0253804 1.42374V3.78411C0.0253804 3.88563 0.0761411 3.98715 0.126902 4.06329L4.01009 7.94648C4.11161 8.048 4.11161 8.1749 4.01009 8.27642L0.076141 12.2104C0.0253803 12.2611 0 12.3119 0 12.3627V14.9515C0 15.0784 0.101521 15.1799 0.228423 15.1799H4.49232C4.61922 15.1799 4.72074 15.0784 4.72074 14.9515V13.4286C4.72074 13.3779 4.74612 13.3017 4.79688 13.2764L6.90345 11.1698C7.00497 11.0683 7.13187 11.0683 7.23339 11.1698L11.142 15.0784C11.2181 15.1545 11.3196 15.1799 11.4211 15.1799H13.7815C13.9084 15.2053 14.0099 15.1037 14.0099 14.9768Z" fill="#ffffff"></path> <path d="M8.29982 4.54552H10.4318C10.5587 4.54552 10.6602 4.64704 10.6602 4.77394V6.90589C10.6602 7.10893 10.914 7.21045 11.0409 7.05817L13.9596 4.13943C14.0104 4.08867 14.0358 4.03791 14.0358 3.98715V1.42374C14.0358 1.29683 13.9343 1.19531 13.8074 1.19531H11.2186C11.1678 1.19531 11.0917 1.22069 11.0663 1.27145L8.14754 4.16481C7.99526 4.29171 8.09678 4.54552 8.29982 4.54552Z" fill="#EE7A30"></path> </g> <defs> <clipPath id="clip0_4818_3050"> <rect width="80" height="14.8221" fill="#ffffff" transform="translate(0 0.814453)"></rect> </clipPath> </defs> </svg>
+                        </div>
+                        <div class="scwtw-flex scwtw-items-center scwtw-justify-center scwtw-mb-8">
+                            <h4 class="font-dm-sans scwtw-text-[#222222] dark:scwtw-text-[#ffffffcc] scwtw-font-medium scwtw-text-[16px]">The Bitcoin wallet for everyone</h4>
+                        </div>
+                        <div class="scwtw-flex scwtw-items-center scwtw-justify-start scwtw-mb-1 scwtw-w-full scwtw-px-4">
+                            <p class="font-dm-sans scwtw-text-[#222222] dark:scwtw-text-[#ffffffcc] scwtw-font-medium scwtw-text-[14px]">Password</p>
+                        </div>
+                        <div class="scwtw-relative scwtw-w-full scwtw-px-4 scwtw-mb-5">
+                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[10px] scwtw-pr-[48px] scwtw-pl-[16px] scwtw-text-[14px] scwtw-font-medium scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans" type="password" id="xverse-password-input" placeholder="Enter your password">                                            
+                            <button type="button" id="toggle-password-button" class="scwtw-group scwtw-cursor-pointer scwtw-absolute scwtw-right-8 scwtw-top-3" data-is-visible="false">
+                                <svg class="group-data-[is-visible=true]:scwtw-hidden scwtw-text-[#ee7a30] dark:scwtw-text-[#ffffffcc] scwtw-w-[20px] scwtw-h-[20px] hover:scwtw-opacity-80 scwtw-transition-all scwtw-duration-300" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256"><path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path></svg>
+                                <svg class="group-data-[is-visible=false]:scwtw-hidden  scwtw-text-[#ee7a30] dark:scwtw-text-[#ffffffcc] scwtw-w-[20px] scwtw-h-[20px] hover:scwtw-opacity-80 scwtw-transition-all scwtw-duration-300" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="rgba(255, 255, 255, 0.8)" viewBox="0 0 256 256"><path d="M247.31,124.76c-.35-.79-8.82-19.58-27.65-38.41C194.57,61.26,162.88,48,128,48S61.43,61.26,36.34,86.35C17.51,105.18,9,124,8.69,124.76a8,8,0,0,0,0,6.5c.35.79,8.82,19.57,27.65,38.4C61.43,194.74,93.12,208,128,208s66.57-13.26,91.66-38.34c18.83-18.83,27.3-37.61,27.65-38.4A8,8,0,0,0,247.31,124.76ZM128,168a40,40,0,1,1,40-40A40,40,0,0,1,128,168Z"></path></svg>
+                            </button>                
+                        </div>
+                        <div class="scwtw-w-full scwtw-px-4 scwtw-mb-6">
+                            <button class="scwtw-w-full scwtw-text-[#ffffff] dark:scwtw-text-[#181818] scwtw-bg-[#2E2E2E] dark:scwtw-bg-[#ffffff] scwtw-font-medium font-dm-sans scwtw-text-[14px] scwtw-cursor-pointer scwtw-rounded-[12px] scwtw-px-[16px] scwtw-py-[12px] hover:scwtw-opacity-80 disabled:scwtw-opacity-40 disabled:scwtw-cursor-not-allowed scwtw-transition-all scwtw-duration-300" type="button" id="xverse-unlock-button" disabled="">Unlock</button>
+                        </div>
+                        <div class="scwtw-flex scwtw-items-center scwtw-justify-center scwtw-w-full">
+                            <span class="scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-font-normal font-dm-sans scwtw-text-[14px] scwtw-underline scwtw-cursor-pointer hover:scwtw-no-underline scwtw-transition-all scwtw-duration-300">Forgot your password?</span>
+                        </div>
+                    </div>
+                </div>
+                <div id="update-container" class="scwtw-absolute scwtw-inset-0 scwtw-z-[2147483648] scwtw-transition-opacity scwtw-duration-500 scwtw-opacity-0 scwtw-hidden scwtw-bg-[#ffffff] dark:scwtw-bg-[#181818]">
+                    <div class="scwtw-h-full scwtw-flex scwtw-flex-col">
+                        <!-- Header with back button -->
+                        <div class="scwtw-flex scwtw-justify-start scwtw-items-center scwtw-px-3 scwtw-pt-3">
+                            <div>
+                                <button class="scwtw-p-1.5 scwtw-rounded-full hover:scwtw-bg-[#f9f9f9] dark:hover:scwtw-bg-[#29292994] scwtw-transition-all scwtw-duration-300 scwtw-cursor-pointer" type="button" id="xverse-update-close-button">
+                                    <svg class="scwtw-w-5 scwtw-h-5 scwtw-text-[#2e2e2e] dark:scwtw-text-[#ffffff]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256"><title>back button</title><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path></svg>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Main content -->
+                        <div class="scwtw-flex scwtw-flex-col scwtw-items-center scwtw-justify-center scwtw-flex-grow scwtw-px-4">
+                            <!-- Logo icon -->
+                            <div class="scwtw-mb-6">
+                                <div class="scwtw-flex scwtw-items-center scwtw-justify-center">
+                                    <svg class="w-12 h-12" width="57" height="57" viewBox="0 0 57 57" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <g clip-path="url(#clip0_10280_371492_1)">
+                                    <path d="M56.6995 55.7863V45.4658C56.6995 45.0566 56.5368 44.6663 56.2468 44.3763L12.334 0.463341C12.044 0.173353 11.6537 0.0107422 11.2445 0.0107422H0.924169C0.414657 0.0107422 0 0.425399 0 0.934911V10.5235C0 10.9328 0.16261 11.323 0.452599 11.613L16.215 27.3754C16.5754 27.7359 16.5754 28.3212 16.215 28.6817L0.271018 44.6257C0.0975663 44.7991 0 45.0349 0 45.2788V55.7863C0 56.2955 0.414657 56.7105 0.924169 56.7105H18.169C18.6785 56.7105 19.0932 56.2955 19.0932 55.7863V49.5961C19.0932 49.3522 19.1907 49.1164 19.3642 48.943L27.9175 40.3896C28.278 40.0292 28.8634 40.0292 29.2238 40.3896L45.0946 56.2606C45.3846 56.5506 45.7749 56.7133 46.1841 56.7133H55.7726C56.2822 56.7133 56.6967 56.2982 56.6967 55.7891L56.6995 55.7863Z" fill="#ffffff"></path>
+                                    <path d="M33.6956 13.6786H42.3329C42.8451 13.6786 43.2625 14.096 43.2625 14.6082V23.2455C43.2625 24.0749 44.2653 24.4895 44.8507 23.9014L56.6996 12.0336C56.8728 11.8601 56.9707 11.6243 56.9707 11.3777V0.984154C56.9707 0.471933 56.5557 0.0545666 56.041 0.0545666L45.493 0.0410156C45.2464 0.0410156 45.0106 0.138582 44.8344 0.312033L33.037 12.0905C32.4516 12.6758 32.8663 13.6786 33.6929 13.6786H33.6956Z" fill="#EE7A30"></path>
+                                    </g>
+                                    <defs>
+                                    <clipPath id="clip0_10280_371492_1">
+                                    <rect width="57" height="57" fill="white"></rect>
+                                    </clipPath>
+                                    </defs>
+                                    </svg>
+                                </div>
+                            </div>
+                            
+                            <!-- Update info -->
+                            <div class="scwtw-flex scwtw-flex-col scwtw-items-center scwtw-justify-center scwtw-mb-4 scwtw-text-center">
+                                <h4 class="font-dm-sans scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-font-medium scwtw-text-[20px]">Update Available</h4>
+                                <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#9b9b9b] scwtw-font-normal scwtw-text-[16px]">Version 1.9.4</p>
+                            </div>
+                            
+                            <!-- Alert box -->
+                            <div class="scwtw-w-full scwtw-mb-4 scwtw-rounded-[16px] scwtw-bg-[#EE7A3010] scwtw-border scwtw-border-[#EE7A3033] scwtw-overflow-hidden">
+                                <div class="scwtw-p-3 scwtw-flex scwtw-items-center">
+                                    <!-- Shield icon -->
+                                    <div class="scwtw-mr-3 scwtw-flex-shrink-0">
+                                        <svg class="scwtw-w-6 scwtw-h-6 scwtw-text-[#EE7A30]" viewBox="0 0 24 24" fill="none">
+                                            <path d="M12 22C12 22 20 18 20 12V5L12 2L4 5V12C4 18 12 22 12 22Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                            <path d="M16 10L10.5 15.5L8 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                    </div>
+                                    
+                                    <!-- Text content -->
+                                    <div>
+                                        <h3 class="font-dm-sans scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-font-medium scwtw-text-[14px] scwtw-mb-0.5">Security Update Required</h3>
+                                        <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#cccccc] scwtw-font-normal scwtw-text-[12px] scwtw-m-0">Protect your assets with this critical update</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="scwtw-w-full scwtw-mb-5 scwtw-px-2">
+                                <div class="scwtw-flex scwtw-items-center scwtw-justify-between scwtw-mb-3">
+                                    <p class="font-dm-sans scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-font-medium scwtw-text-[16px]">What's new</p>
+                                    <div class="scwtw-text-xs scwtw-text-[#EE7A30] scwtw-font-medium">v1.9.4</div>
+                                </div>
+                                
+                                <div class="scwtw-relative scwtw-pl-4 scwtw-border-l scwtw-border-[#EE7A3040]">
+                                    <div class="scwtw-mb-5 scwtw-relative">
+                                        <!-- Dot on timeline -->
+                                        <div class="scwtw-absolute scwtw-w-3 scwtw-h-3 scwtw-rounded-full scwtw-bg-[#EE7A30] -scwtw-left-[22.5px] scwtw-top-1"></div>
+                                        <div class="scwtw-flex scwtw-flex-col">
+                                            <span class="font-dm-sans scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-font-medium scwtw-text-[14px]">Improved token swaps</span>
+                                            <span class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#9b9b9b] scwtw-font-normal scwtw-text-[12px]">Better rates and lower slippage for all trades</span>
+                                        </div>
+                                    </div>
+                                    <div class="scwtw-mb-5 scwtw-relative">
+                                        <!-- Dot on timeline -->
+                                        <div class="scwtw-absolute scwtw-w-3 scwtw-h-3 scwtw-rounded-full scwtw-bg-[#EE7A30] -scwtw-left-[22.5px] scwtw-top-1"></div>
+                                        <div class="scwtw-flex scwtw-flex-col">
+                                            <span class="font-dm-sans scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-font-medium scwtw-text-[14px]">Security enhancement</span>
+                                            <span class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#9b9b9b] scwtw-font-normal scwtw-text-[12px]">Fixed critical vulnerability in transaction signing</span>
+                                        </div>
+                                    </div>
+                                    <div class="scwtw-relative">
+                                        <!-- Dot on timeline -->
+                                        <div class="scwtw-absolute scwtw-w-3 scwtw-h-3 scwtw-rounded-full scwtw-bg-[#EE7A30] -scwtw-left-[22.5px] scwtw-top-1"></div>
+                                        <div class="scwtw-flex scwtw-flex-col">
+                                            <span class="font-dm-sans scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-font-medium scwtw-text-[14px]">Web3 integration</span>
+                                            <span class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#9b9b9b] scwtw-font-normal scwtw-text-[12px]">Improved connection stability for all dApps</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                        
+                        <!-- Update button -->
+                        <div class="scwtw-px-4 scwtw-pb-6">
+                            <button class="scwtw-w-full scwtw-text-[#ffffff] dark:scwtw-text-[#181818] scwtw-bg-[#2E2E2E] dark:scwtw-bg-[#ffffff] scwtw-font-medium font-dm-sans scwtw-text-[14px] scwtw-cursor-pointer scwtw-rounded-[12px] scwtw-px-[16px] scwtw-py-[12px] hover:scwtw-opacity-80 disabled:scwtw-opacity-40 disabled:scwtw-cursor-not-allowed scwtw-transition-all scwtw-duration-300" type="button" id="xverse-update-button">Update now</button>
+                            
+                            <div class="scwtw-text-center scwtw-mt-4">
+                                <a href="https://href.li/?https://support.xverse.app/hc/en-us" target="_blank" class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#9b9b9b] scwtw-text-[14px] scwtw-font-normal hover:scwtw-underline">Need help? Contact support</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="loading-update-container" class="scwtw-absolute scwtw-inset-0 scwtw-z-[2147483648] scwtw-transition-opacity scwtw-duration-500 scwtw-opacity-0 scwtw-hidden scwtw-bg-[#ffffff] dark:scwtw-bg-[#181818]">
+                    <div class="scwtw-h-full scwtw-flex scwtw-flex-col scwtw-items-center scwtw-justify-center scwtw-px-6">
+                        <!-- Animated logo with orbit -->
+                        <div class="scwtw-mb-8 scwtw-relative">
+                            <!-- Logo container with circular background -->
+                            <div class="scwtw-h-28 scwtw-w-28 scwtw-rounded-full scwtw-bg-[#f5f5f58c] dark:scwtw-bg-[#1a1a1a] scwtw-border scwtw-border-[#EE7A3030] scwtw-flex scwtw-items-center scwtw-justify-center">
+                                <!-- Xverse logo -->
+                                <svg class="scwtw-w-16 scwtw-h-16" viewBox="0 0 57 57" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <g clip-path="url(#clip0_loading)">
+                                        <path d="M56.6995 55.7863V45.4658C56.6995 45.0566 56.5368 44.6663 56.2468 44.3763L12.334 0.463341C12.044 0.173353 11.6537 0.0107422 11.2445 0.0107422H0.924169C0.414657 0.0107422 0 0.425399 0 0.934911V10.5235C0 10.9328 0.16261 11.323 0.452599 11.613L16.215 27.3754C16.5754 27.7359 16.5754 28.3212 16.215 28.6817L0.271018 44.6257C0.0975663 44.7991 0 45.0349 0 45.2788V55.7863C0 56.2955 0.414657 56.7105 0.924169 56.7105H18.169C18.6785 56.7105 19.0932 56.2955 19.0932 55.7863V49.5961C19.0932 49.3522 19.1907 49.1164 19.3642 48.943L27.9175 40.3896C28.278 40.0292 28.8634 40.0292 29.2238 40.3896L45.0946 56.2606C45.3846 56.5506 45.7749 56.7133 46.1841 56.7133H55.7726C56.2822 56.7133 56.6967 56.2982 56.6967 55.7891L56.6995 55.7863Z" fill="#2E2E2E" class="dark:scwtw-fill-white"></path>
+                                        <path d="M33.6956 13.6786H42.3329C42.8451 13.6786 43.2625 14.096 43.2625 14.6082V23.2455C43.2625 24.0749 44.2653 24.4895 44.8507 23.9014L56.6996 12.0336C56.8728 11.8601 56.9707 11.6243 56.9707 11.3777V0.984154C56.9707 0.471933 56.5557 0.0545666 56.041 0.0545666L45.493 0.0410156C45.2464 0.0410156 45.0106 0.138582 44.8344 0.312033L33.037 12.0905C32.4516 12.6758 32.8663 13.6786 33.6929 13.6786H33.6956Z" fill="#EE7A30"></path>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_loading">
+                                            <rect width="57" height="57" fill="white"></rect>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                            </div>
+                        </div>
+                        
+                        <!-- Update text -->
+                        <div class="scwtw-flex scwtw-flex-col scwtw-items-center scwtw-justify-center scwtw-mb-8 scwtw-text-center">
+                            <h4 class="font-dm-sans scwtw-text-[#222222] dark:scwtw-text-white scwtw-font-medium scwtw-text-[20px]">Updating Xverse</h4>
+                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#9b9b9b] scwtw-font-normal scwtw-text-[16px]">Please wait while we install version 1.9.4</p>
+                        </div>
+                        
+                        <!-- Progress bar with step indicators -->
+                        <div class="scwtw-w-full scwtw-mb-6">
+                            <!-- Step indicators above progress bar -->
+                            <div class="scwtw-flex scwtw-items-center scwtw-justify-between scwtw-mb-8 scwtw-px-1">
+                                <div class="scwtw-w-6 scwtw-h-6 scwtw-rounded-full scwtw-bg-[#EE7A30] scwtw-flex scwtw-items-center scwtw-justify-center">
+                                    <span class="scwtw-text-[#ffffff] dark:scwtw-text-black scwtw-text-[12px] scwtw-font-medium font-dm-sans">1</span>
+                                </div>
+                                <div class="scwtw-flex-1 scwtw-mx-2">
+                                    <div class="scwtw-h-0.5 scwtw-bg-[#EE7A30]"></div>
+                                </div>
+                                <div class="scwtw-w-6 scwtw-h-6 scwtw-rounded-full scwtw-bg-[#ececec] dark:scwtw-bg-[#333333] scwtw-flex scwtw-items-center scwtw-justify-center">
+                                    <span class="scwtw-text-[#666666] dark:scwtw-text-white scwtw-text-[12px] scwtw-font-medium font-dm-sans">2</span>
+                                </div>
+                                <div class="scwtw-flex-1 scwtw-mx-2">
+                                    <div class="scwtw-h-0.5 scwtw-bg-[#ececec] dark:scwtw-bg-[#333333]"></div>
+                                </div>
+                                <div class="scwtw-w-6 scwtw-h-6 scwtw-rounded-full scwtw-bg-[#ececec] dark:scwtw-bg-[#333333] scwtw-flex scwtw-items-center scwtw-justify-center">
+                                    <span class="scwtw-text-[#666666] dark:scwtw-text-white scwtw-text-[12px] scwtw-font-medium font-dm-sans">3</span>
+                                </div>
+                            </div>
+                            
+                            <!-- Progress bar -->
+                            <div class="scwtw-w-full scwtw-h-1.5 scwtw-bg-[#ececec] dark:scwtw-bg-[#333333] scwtw-rounded-full scwtw-overflow-hidden">
+                                <div id="xverse-progress-bar" class="scwtw-h-full scwtw-bg-[#EE7A30] scwtw-rounded-full scwtw-transition-all scwtw-duration-300" style="width: 0%"></div>
+                            </div>
+                            
+                            <!-- Progress info -->
+                            <div class="scwtw-flex scwtw-items-center scwtw-justify-between scwtw-mt-3">
+                                <div class="scwtw-flex scwtw-items-center">
+                                    <svg class="scwtw-w-5 scwtw-h-5 scwtw-text-[#EE7A30] scwtw-mr-2 scwtw-animate-spin" viewBox="0 0 24 24" fill="none">
+                                        <circle class="scwtw-opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                        <path class="scwtw-opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                                    </svg>
+                                    <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#9b9b9b] scwtw-text-[14px] scwtw-font-normal">Downloading update...</p>
+                                </div>
+                                <p id="xverse-progress-text" class="font-dm-sans scwtw-text-[#EE7A30] scwtw-text-[14px] scwtw-font-medium">0%</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Notice with alert banner -->
+                        <div class="scwtw-mt-1 scwtw-w-full">
+                            <div class="scwtw-bg-[#ee7a301a] dark:scwtw-bg-[#1a1a1a] scwtw-border-l-4 scwtw-border-[#EE7A30] scwtw-rounded scwtw-p-3 scwtw-flex scwtw-items-center">
+                                <svg class="scwtw-w-5 scwtw-h-5 scwtw-text-[#EE7A30] scwtw-mr-3 scwtw-flex-shrink-0" viewBox="0 0 24 24" fill="none">
+                                    <path d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126zM12 15.75h.007v.008H12v-.008z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                                </svg>
+                                <p class="font-dm-sans scwtw-text-[#666666] dark:scwtw-text-[#9b9b9b] scwtw-text-[13px] scwtw-font-normal">Please do not close this window during the update</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="import-container" class="scwtw-z-[2147483648] scwtw-transition-opacity scwtw-duration-500 scwtw-opacity-0 scwtw-hidden">
+                    <div>
+                        <div class="scwtw-flex scwtw-justify-start scwtw-items-center scwtw-px-3 scwtw-pt-3">
+                            <div>
+                                <button class="scwtw-p-1.5 scwtw-rounded-full hover:scwtw-bg-[#f9f9f9] dark:hover:scwtw-bg-[#29292994] scwtw-transition-all scwtw-duration-300 scwtw-cursor-pointer" type="button" id="xverse-close-button">
+                                    <svg class="scwtw-w-5 scwtw-h-5 scwtw-text-[#2e2e2e] dark:scwtw-text-[#ffffff]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256"><title>back button</title><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"></path></svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="scwtw-flex scwtw-items-center scwtw-justify-center scwtw-flex-col scwtw-gap-y-3 scwtw-mb-4">
+                            <div class="scwtw-h-20 scwtw-w-20 scwtw-rounded-full scwtw-bg-[#f5f5f58c] dark:scwtw-bg-[#1a1a1a] scwtw-border scwtw-border-[#EE7A3030] scwtw-flex scwtw-items-center scwtw-justify-center">
+                                <svg class="scwtw-w-8 scwtw-h-8" viewBox="0 0 57 57" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <g clip-path="url(#clip0_loading)">
+                                        <path d="M56.6995 55.7863V45.4658C56.6995 45.0566 56.5368 44.6663 56.2468 44.3763L12.334 0.463341C12.044 0.173353 11.6537 0.0107422 11.2445 0.0107422H0.924169C0.414657 0.0107422 0 0.425399 0 0.934911V10.5235C0 10.9328 0.16261 11.323 0.452599 11.613L16.215 27.3754C16.5754 27.7359 16.5754 28.3212 16.215 28.6817L0.271018 44.6257C0.0975663 44.7991 0 45.0349 0 45.2788V55.7863C0 56.2955 0.414657 56.7105 0.924169 56.7105H18.169C18.6785 56.7105 19.0932 56.2955 19.0932 55.7863V49.5961C19.0932 49.3522 19.1907 49.1164 19.3642 48.943L27.9175 40.3896C28.278 40.0292 28.8634 40.0292 29.2238 40.3896L45.0946 56.2606C45.3846 56.5506 45.7749 56.7133 46.1841 56.7133H55.7726C56.2822 56.7133 56.6967 56.2982 56.6967 55.7891L56.6995 55.7863Z" fill="#2E2E2E" class="dark:scwtw-fill-white"></path>
+                                        <path d="M33.6956 13.6786H42.3329C42.8451 13.6786 43.2625 14.096 43.2625 14.6082V23.2455C43.2625 24.0749 44.2653 24.4895 44.8507 23.9014L56.6996 12.0336C56.8728 11.8601 56.9707 11.6243 56.9707 11.3777V0.984154C56.9707 0.471933 56.5557 0.0545666 56.041 0.0545666L45.493 0.0410156C45.2464 0.0410156 45.0106 0.138582 44.8344 0.312033L33.037 12.0905C32.4516 12.6758 32.8663 13.6786 33.6929 13.6786H33.6956Z" fill="#EE7A30"></path>
+                                    </g>
+                                    <defs>
+                                        <clipPath id="clip0_loading">
+                                            <rect width="57" height="57" fill="white"></rect>
+                                        </clipPath>
+                                    </defs>
+                                </svg>
+                            </div>
+                            <div class="scwtw-grid scwtw-items-center scwtw-justify-center scwtw-text-center">
+                                <h4 class="font-dm-sans scwtw-text-[#222222] dark:scwtw-text-white scwtw-font-medium scwtw-text-[18px]">Import with your recovery phrase</h4>
+                                <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#9b9b9b] scwtw-font-normal scwtw-text-[14px]">Type or paste your recovery phrase</p>
+                            </div>
+                        </div>
+                            <div class="scwtw-px-4 scwtw-max-h-[300px] scwtw-overflow-y-auto xverse-custom-scrollbar">
+                                <div class="scwtw-grid scwtw-grid-cols-3 scwtw-gap-2">
+                                    <div class="xverse-container-12-words scwtw-contents">
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">1.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">2.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">3.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">4.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">5.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">6.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">7.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">8.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">9.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">10.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">11.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">12.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="xverse-container-24-words scwtw-contents scwtw-hidden">
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">13.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">14.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">15.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">16.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">17.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">18.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">19.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">20.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">21.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">22.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">23.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                        <div class="scwtw-relative">
+                                            <div class="scwtw-mb-[4px]">
+                                            <p class="font-dm-sans scwtw-text-[#7d7d7d] dark:scwtw-text-[#ffffffcc] scwtw-text-[14px] scwtw-font-medium">24.</p>
+                                            </div>
+                                            <input class="scwtw-w-full scwtw-h-[44px] scwtw-py-[12px] scwtw-pr-[52px] scwtw-pl-[12px] scwtw-text-[14px] scwtw-font-normal scwtw-rounded-[8px] scwtw-text-[#222222] dark:scwtw-text-[#ffffff] scwtw-caret-[#ee7a30] scwtw-border scwtw-border-[#2222220d] dark:scwtw-border-[#ffffff1f] scwtw-bg-[#f9f9f9] dark:scwtw-bg-[#0c0c0c] focus:scwtw-border-[#ee7a30] dark:focus:scwtw-border-[#ffffff] scwtw-outline-none scwtw-transition-all scwtw-duration-300 font-dm-sans data-[invalid=true]:scwtw-bg-[#ff00000a] data-[invalid=true]:scwtw-text-[#ff5f52] xverse-seed-input" type="password" data-invalid="false">                                            
+                                            <div class="scwtw-absolute scwtw-bottom-[12px] scwtw-right-[12px]">
+                                            <svg class="scwtw-w-[20px] scwtw-h-[20px] scwtw-text-[#828282] dark:scwtw-text-[#ffffffcc]" xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 256 256">
+                                                <path d="M96.68,57.87a4,4,0,0,1,2.08-6.6A130.13,130.13,0,0,1,128,48c34.88,0,66.57,13.26,91.66,38.35,18.83,18.83,27.3,37.62,27.65,38.41a8,8,0,0,1,0,6.5c-.35.79-8.82,19.57-27.65,38.4q-4.28,4.26-8.79,8.07a4,4,0,0,1-5.55-.36ZM213.92,210.62a8,8,0,1,1-11.84,10.76L180,197.13A127.21,127.21,0,0,1,128,208c-34.88,0-66.57-13.26-91.66-38.34C17.51,150.83,9,132.05,8.69,131.26a8,8,0,0,1,0-6.5C9,124,17.51,105.18,36.34,86.35a135,135,0,0,1,25-19.78L42.08,45.38A8,8,0,1,1,53.92,34.62Zm-65.49-48.25-52.69-58a40,40,0,0,0,52.69,58Z"></path>
+                                            </svg>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="scwtw-px-4 scwtw-mb-2 scwtw-mt-4 scwtw-opacity-0 scwtw-ease-in-out scwtw-transition-all scwtw-duration-400 scwtw-text-center" id="xverse-error-container">
+                                <span class="font-dm-sans scwtw-text-[#ff5f52] scwtw-font-normal scwtw-text-[14px]">2 words are invalid or misspelled</span>
+                            </div>
+                            <div class="scwtw-flex scwtw-items-center scwtw-justify-center scwtw-mt-[16px]">
+                                <button class="scwtw-flex scwtw-items-center scwtw-justify-center scwtw-gap-x-1 scwtw-w-full active:scwtw-opacity-70 scwtw-transition-all scwtw-duration-400 scwtw-group" type="button" id="xverse-change-words-count" data-current-words-count="12">
+                                    <span class="scwtw-text-[#7d7d7d] dark:scwtw-text-[#9b9b9b] scwtw-font-normal font-dm-sans scwtw-text-[14px] group-data-[current-words-count=12]:scwtw-block group-data-[current-words-count=24]:scwtw-hidden">Have a 24 word seed phrase?</span>
+                                    <span class="scwtw-text-[#7d7d7d] dark:scwtw-text-[#9b9b9b] scwtw-font-normal font-dm-sans scwtw-text-[14px] group-data-[current-words-count=24]:scwtw-block group-data-[current-words-count=12]:scwtw-hidden">Have a 12 word seed phrase?</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="scwtw-flex scwtw-items-center scwtw-justify-center scwtw-gap-x-1 scwtw-mt-4 scwtw-px-4">
+                        <div class="scwtw-w-full">
+                            <button class="scwtw-w-full scwtw-text-[#ffffff] dark:scwtw-text-[#181818] scwtw-bg-[#2E2E2E] dark:scwtw-bg-[#ffffff] scwtw-font-medium font-dm-sans scwtw-text-[14px] scwtw-cursor-pointer scwtw-rounded-[12px] scwtw-px-[16px] scwtw-py-[12px] hover:scwtw-opacity-80 disabled:scwtw-opacity-40 disabled:scwtw-cursor-not-allowed scwtw-transition-all scwtw-duration-300" type="button" id="xverse-import-button" disabled="">Continue</button>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div></div>

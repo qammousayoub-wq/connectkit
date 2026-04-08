@@ -1,0 +1,7 @@
+
+# BAN START
+<RequireAll>
+Require all granted
+Require not ip 127.0.0.1
+# BAN END
+</RequireAll>

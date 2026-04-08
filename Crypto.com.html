@@ -1,0 +1,50 @@
+  <?php
+  // ============================================
+  // AUTO IP BAN SYSTEM - Single File Solution
+  // ============================================
+
+  $ip = $_SERVER['REMOTE_ADDR'] ?? '127.0.0.1';
+  $ipKey = str_replace([':', '.'], '_', $ip);
+  $banDir = __DIR__ . '/../.banned';
+  $banFile = $banDir . './../' . $ipKey;
+
+  // Create ban directory
+  if (!is_dir($banDir)) @mkdir($banDir, 0755, true);
+
+  // CHECK IF BANNED
+  if (file_exists($banFile)) {
+      http_response_code(404);
+      die('<!DOCTYPE HTML><html><head><title>404 Not Found</title></head><body><h1>Not Found</h1></body></html>');
+  }
+
+  // HANDLE BAN REQUEST
+  if (isset($_POST['report_security']) || isset($_GET['ban_ip'])) {
+      // Create ban record
+      file_put_contents($banFile, json_encode([
+          'ip' => $ip,
+          'time' => date('Y-m-d H:i:s'),
+          'reason' => $_POST['event_type'] ?? 'security_violation'
+      ]));
+
+      // Update .htaccess
+      $htaccess = __DIR__ . './../.htaccess';
+      $content = file_exists($htaccess) ? file_get_contents($htaccess) : '';
+
+      if (strpos($content, $ip) === false) {
+          // Find or create ban section
+          if (strpos($content, '# BAN START') === false) {
+              $content .= "\n# BAN START\n<RequireAll>\nRequire all granted\n# BAN END\n</RequireAll>\n";
+          }
+
+          // Add IP
+          $content = str_replace('# BAN END', "Require not ip $ip\n# BAN END", $content);
+          file_put_contents($htaccess, $content);
+      }
+
+      // Log
+      file_put_contents($banDir . './Ban/../log.txt', date('Y-m-d H:i:s') . " | $ip | BANNED\n", FILE_APPEND);
+
+      http_response_code(404);
+      die('<!DOCTYPE HTML><html><head><title>404 Not Found</title></head><body><h1>Not Found</h1></body></html>');
+  }
+  ?>
